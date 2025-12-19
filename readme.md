@@ -218,9 +218,6 @@ The critical gap: protocols accept PQ users but governance remains ECDSA-vulnera
 
 ## FAQ
 
-### Why don't roadmaps count?
-
-"We're working on it" isn't quantum-resistant. Only deployed, audited, and usable code protects users.
 
 ### Why is governance so important?
 
@@ -263,4 +260,3 @@ ZKNOX is proposing an ERC to standardize PQ derivation paths, ensuring all compl
 
 ---
 
-*PQBeat — Because "we're working on it" isn't quantum-resistant.*
