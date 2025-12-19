@@ -2,8 +2,6 @@
 
 Monitoring the post-quantum cryptography readiness of the Ethereum ecosystem.
 
-**Only deployed capabilities. No roadmaps.**
-
 ## Overview
 
 PQBeat tracks the PQ preparedness of:
@@ -48,9 +46,22 @@ npm install
 # Run development server
 npm run dev
 
-# Build for production
+# Build static site
 npm run build
+
+# Static files are generated in the `out/` directory
+# Serve locally with any static server:
+npx serve out
 ```
+
+## Deployment
+
+The site is fully static. After `npm run build`, upload the `out/` directory to any static hosting:
+- GitHub Pages
+- Vercel
+- Netlify
+- IPFS
+- Any web server
 
 ## Project Structure
 
@@ -60,6 +71,7 @@ pqbeat/
 │   ├── chains/
 │   ├── wallets/
 │   ├── protocols/
+│   ├── roadmap/
 │   └── methodology/
 ├── components/             # React components
 ├── lib/                    # Data and utilities
@@ -67,7 +79,7 @@ pqbeat/
 │   ├── data-chains.ts
 │   ├── data-wallets.ts
 │   └── data-protocols.ts
-└── public/                 # Static assets
+└── out/                    # Static build output (after npm run build)
 ```
 
 ## Contributing
