@@ -11,7 +11,7 @@ export function Footer() {
               PQ<span className="text-pq-accent">Beat</span>
             </span>
             <span className="text-pq-text-dim text-sm">
-              — Because &quot;we&apos;re working on it&quot; isn&apos;t quantum-resistant.
+              — Tracking Post-Quantum Readiness
             </span>
           </div>
           
@@ -25,7 +25,7 @@ export function Footer() {
               Built by ZKNOX
             </a>
             <a
-              href="https://github.com/zknox/pqbeat"
+              href="https://github.com/ZKNoxHQ/PQbeat"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-pq-accent transition-colors"
@@ -43,9 +43,7 @@ export function Footer() {
         
         <div className="mt-6 pt-6 border-t border-pq-border text-center text-xs text-pq-text-dim">
           <p>
-            Data updated manually. Only deployed, verifiable on-chain state is considered.
-            <br />
-            No roadmaps. No promises. Only code.
+            Data updated manually. Evaluations based on deployed, verifiable on-chain state.
           </p>
         </div>
       </div>

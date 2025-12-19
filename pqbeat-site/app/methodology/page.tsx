@@ -19,7 +19,7 @@ export default function MethodologyPage() {
       <section className="prose prose-invert max-w-none">
         <p className="text-lg text-pq-text-dim">
           PQBeat evaluates the post-quantum preparedness of the Ethereum ecosystem.
-          Unlike roadmaps and promises, <strong className="text-pq-accent">only deployed capabilities are considered</strong>.
+          Evaluations are based on <strong className="text-pq-accent">deployed, verifiable on-chain capabilities</strong>.
         </p>
       </section>
 
@@ -28,17 +28,17 @@ export default function MethodologyPage() {
         <h2 className="font-display text-2xl font-semibold mb-6">Core Principles</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="bg-pq-surface rounded-xl border border-pq-border p-6">
-            <h3 className="font-semibold mb-2 text-pq-accent">Verification Only</h3>
+            <h3 className="font-semibold mb-2 text-pq-accent">Deployed Code</h3>
             <p className="text-sm text-pq-text-dim">
               All evaluations based on deployed, verifiable on-chain state.
               Code must be audited and usable in production.
             </p>
           </div>
           <div className="bg-pq-surface rounded-xl border border-pq-border p-6">
-            <h3 className="font-semibold mb-2 text-pq-accent">No Roadmaps</h3>
+            <h3 className="font-semibold mb-2 text-pq-accent">Verifiable State</h3>
             <p className="text-sm text-pq-text-dim">
-              Announced plans without deployment = Stage 0.
-              &quot;We&apos;re working on it&quot; isn&apos;t quantum-resistant.
+              Stages reflect current deployment status.
+              Future plans are tracked separately in the Roadmap section.
             </p>
           </div>
           <div className="bg-pq-surface rounded-xl border border-pq-border p-6">
@@ -245,7 +245,7 @@ export default function MethodologyPage() {
       {/* Tagline */}
       <section className="text-center py-8">
         <p className="font-display text-xl text-pq-text-dim italic">
-          &quot;Because &apos;we&apos;re working on it&apos; isn&apos;t quantum-resistant.&quot;
+          Tracking the path to quantum-resistant Ethereum.
         </p>
       </section>
     </div>

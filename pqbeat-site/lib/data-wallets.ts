@@ -28,7 +28,7 @@ export const wallets: WalletData[] = [
       pq_algorithms: ['ML-DSA (Dilithium)', 'Falcon'],
       bip39_pq_derivation: true,
     },
-    notes: 'Hardware wallet with PQ support',
+    notes: 'First hardware wallet with ML-DSA support',
     links: {
       website: 'https://zknox.io',
     },
@@ -60,7 +60,7 @@ export const wallets: WalletData[] = [
       pq_algorithms: [],
       bip39_pq_derivation: false,
     },
-    notes: 'No PQ support announced',
+    notes: 'Software updates verification only is PQ',
     links: {
       website: 'https://trezor.io',
     },

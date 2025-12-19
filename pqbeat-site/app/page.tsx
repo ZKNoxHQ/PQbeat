@@ -34,7 +34,7 @@ export default function Home() {
           <p className="text-xl text-pq-text-dim max-w-2xl mx-auto">
             Monitoring the post-quantum cryptography readiness of the Ethereum ecosystem.
             <br />
-            <span className="text-pq-accent font-semibold">Only deployed capabilities. No roadmaps.</span>
+            <span className="text-pq-accent font-semibold">Tracking deployed capabilities across chains, wallets, and protocols.</span>
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 pt-4">
@@ -284,7 +284,7 @@ export default function Home() {
           by submitting data via GitHub.
         </p>
         <a
-          href="https://github.com/zknox/pqbeat"
+          href="https://github.com/ZKNoxHQ/PQbeat"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-6 py-3 bg-pq-accent text-white rounded-lg font-medium hover:bg-pq-accent-dim transition-colors"

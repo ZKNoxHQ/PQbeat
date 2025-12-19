@@ -10,6 +10,7 @@ const navItems = [
   { href: '/chains', label: 'L1/L2 Chains' },
   { href: '/wallets', label: 'Wallets' },
   { href: '/protocols', label: 'Protocols' },
+  { href: '/roadmap', label: 'Roadmap' },
   { href: '/methodology', label: 'Methodology' },
 ];
 
@@ -57,7 +58,7 @@ export function Navigation() {
           {/* GitHub Link */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="https://github.com/zknox/pqbeat"
+              href="https://github.com/ZKNoxHQ/PQbeat"
               target="_blank"
               rel="noopener noreferrer"
               className="text-pq-text-dim hover:text-pq-text transition-colors text-sm"
