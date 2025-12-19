@@ -1,0 +1,130 @@
+import { ChainData } from './types';
+
+export const chains: ChainData[] = [
+  {
+    id: 'ethereum',
+    name: 'Ethereum',
+    type: 'L1',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'ZKNOX contracts pending deployment → Stage 1',
+    links: {
+      website: 'https://ethereum.org',
+      explorer: 'https://etherscan.io',
+    },
+  },
+  {
+    id: 'arbitrum',
+    name: 'Arbitrum One',
+    type: 'L2',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'Inherits L1 contracts when deployed',
+    links: {
+      website: 'https://arbitrum.io',
+      explorer: 'https://arbiscan.io',
+    },
+  },
+  {
+    id: 'base',
+    name: 'Base',
+    type: 'L2',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'Inherits L1 contracts when deployed',
+    links: {
+      website: 'https://base.org',
+      explorer: 'https://basescan.org',
+    },
+  },
+  {
+    id: 'optimism',
+    name: 'OP Mainnet',
+    type: 'L2',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'Inherits L1 contracts when deployed',
+    links: {
+      website: 'https://optimism.io',
+      explorer: 'https://optimistic.etherscan.io',
+    },
+  },
+  {
+    id: 'starknet',
+    name: 'Starknet',
+    type: 'L2',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'STARK-native, no PQ signature verifier yet',
+    links: {
+      website: 'https://starknet.io',
+      explorer: 'https://starkscan.co',
+    },
+  },
+  {
+    id: 'linea',
+    name: 'Linea',
+    type: 'L2',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'ZK rollup, no PQ support yet',
+    links: {
+      website: 'https://linea.build',
+      explorer: 'https://lineascan.build',
+    },
+  },
+  {
+    id: 'zksync',
+    name: 'zkSync Era',
+    type: 'L2',
+    stage: 0,
+    details: {
+      pq_verifier: false,
+      precompiles: false,
+      eip_7701: false,
+      zk_recovery: false,
+      pq_consensus: false,
+    },
+    notes: 'Native AA, no PQ signature support',
+    links: {
+      website: 'https://zksync.io',
+      explorer: 'https://explorer.zksync.io',
+    },
+  },
+];
