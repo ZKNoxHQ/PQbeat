@@ -184,7 +184,7 @@ export default function WalletsPage() {
       <div className="bg-pq-surface rounded-xl border border-pq-border p-6">
         <p className="text-pq-text-dim italic">
           <strong className="text-pq-text">Reminder:</strong> A wallet&apos;s stage cannot exceed the stage of the chain it operates on.
-          Stage 2+ requires BIP32/39 compliant PQ key derivation per the upcoming ZKNOX ERC standard.
+          Stage 2+ requires BIP32/39 compliant PQ key derivation.
         </p>
       </div>
     </div>

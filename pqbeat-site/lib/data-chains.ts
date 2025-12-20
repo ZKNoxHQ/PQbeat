@@ -13,7 +13,7 @@ export const chains: ChainData[] = [
       zk_recovery: false,
       pq_consensus: false,
     },
-    notes: 'ZKNOX contracts pending deployment → Stage 1',
+    notes: 'Kohaku PQ account deployment',
     links: {
       website: 'https://ethereum.org',
       explorer: 'https://etherscan.io',
@@ -85,7 +85,7 @@ export const chains: ChainData[] = [
       zk_recovery: false,
       pq_consensus: false,
     },
-    notes: 'STARK-native, no PQ signature verifier yet',
+    notes: 'STARK-native, no PQ Account',
     links: {
       website: 'https://starknet.io',
       explorer: 'https://starkscan.co',

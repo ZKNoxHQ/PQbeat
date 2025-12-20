@@ -119,7 +119,7 @@ export default function MethodologyPage() {
             </div>
             <div className="flex items-start gap-4">
               <StageBadge stage={2} size="sm" />
-              <span className="text-sm">PQ smart account on Stage 2 chain + BIP32/39 compliant PQ key derivation (per ZKNOX ERC)</span>
+              <span className="text-sm">PQ smart account on Stage 2 chain + BIP32/39 compliant PQ key derivation</span>
             </div>
           </div>
           <div className="mt-4 p-4 bg-pq-border/50 rounded-lg">
@@ -194,7 +194,7 @@ export default function MethodologyPage() {
               <li><strong className="text-pq-text">PQ Key Generation:</strong> Can derive PQ keypairs (ML-DSA, Falcon, etc.)</li>
               <li><strong className="text-pq-text">PQ Smart Account:</strong> Can deploy and manage PQ-secured smart accounts</li>
               <li><strong className="text-pq-text">PQ Signing:</strong> Can sign transactions with PQ signatures</li>
-              <li><strong className="text-pq-text">BIP32/39 PQ Derivation:</strong> Stage 2+ requirement per upcoming ZKNOX ERC</li>
+              <li><strong className="text-pq-text">BIP32/39 PQ Derivation:</strong> Stage 2+ requirement</li>
               <li><strong className="text-pq-text">Recovery Witness:</strong> Can generate witness for ZK-recovery (Stage 3+)</li>
             </ul>
           </div>

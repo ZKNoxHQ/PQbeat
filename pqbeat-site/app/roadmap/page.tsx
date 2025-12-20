@@ -35,6 +35,22 @@ const ethereumCLEfforts = [
     },
   },
   {
+    id: 'kohaku-pq-account',
+    name: 'Kohaku PQ Account',
+    status: 'research',
+    description: 'ERC4337 PQ Account',
+    links: {},
+  },
+  {
+    id: 'falzkon',
+    name: 'FALZKON',
+    status: 'research',
+    description: 'ZK-Friendly PQ signature scheme',
+    links: {
+      github: 'https://github.com/ZKNoxHQ/falzkon',
+    },
+  },
+  {
     id: 'pq-consensus',
     name: 'Post-Quantum Consensus Layer',
     status: 'research',
@@ -164,6 +180,17 @@ export default function RoadmapPage() {
                     >
                       <ExternalLink className="w-4 h-4" />
                       Research
+                    </a>
+                  )}
+                  {effort.links.github && (
+                    <a
+                      href={effort.links.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 text-sm text-pq-accent hover:underline"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      GitHub
                     </a>
                   )}
                 </div>

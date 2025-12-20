@@ -3,7 +3,7 @@ import { WalletData } from './types';
 export const wallets: WalletData[] = [
   {
     id: 'zknox-kohaku',
-    name: 'ZKNOX Kohaku',
+    name: 'Kohaku',
     type: 'software',
     stage: 1,
     chains: ['ethereum'],
@@ -19,7 +19,7 @@ export const wallets: WalletData[] = [
   },
   {
     id: 'zknox-kohaku-hw',
-    name: 'ZKNOX Kohaku HW',
+    name: 'Kohaku HW',
     type: 'hardware',
     stage: 1,
     chains: ['ethereum'],
