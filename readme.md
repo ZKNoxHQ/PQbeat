@@ -6,8 +6,9 @@ Tracking the post-quantum cryptography readiness of the Ethereum ecosystem.
 
 PQBeat evaluates the post-quantum preparedness of L1/L2 chains, wallets, and protocols.
 
-The consensus layer is the easy part. When the time comes, a coordinated hard fork will migrate all validators at once — a single, synchronized upgrade.
-The execution layer is the real challenge. There is no hard fork for user accounts, smart contracts, or protocol governance. Each wallet must adopt PQ signatures. Each protocol must accept smart accounts. Each user must migrate their assets. This fragmented landscape — millions of independent actors with no forced upgrade path — will take years of advocacy, tooling, and incremental adoption.
+**The consensus layer is the easy part.** When the time comes, a coordinated hard fork will migrate all validators at once — a single, synchronized upgrade.
+
+**The execution layer is the real challenge.** There is no hard fork for user accounts, smart contracts, or protocol governance. Each wallet must adopt PQ signatures. Each protocol must accept smart accounts. Each user must migrate their assets. This fragmented landscape — millions of independent actors with no forced upgrade path — will take years of advocacy, tooling, and incremental adoption.
 
 PQBeat exists to track this long migration and make progress visible.
 ---
