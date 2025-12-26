@@ -148,11 +148,11 @@ export default function ProtocolsPage() {
           <ul className="space-y-2 text-sm text-pq-text-dim">
             <li className="flex items-start gap-2">
               <span className="text-green-400">✓</span>
-              No <code className="text-pq-accent">tx.origin == msg.sender</code> checks
+              <span>No <code className="text-pq-accent">tx.origin == msg.sender</code> checks <span className="text-pq-text-dim">(4337 blocker)</span></span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-green-400">✓</span>
-              No <code className="text-pq-accent">isContract()</code> restrictions
+              <span>No <code className="text-pq-accent">extcodesize() == 0</code> checks <span className="text-pq-text-dim">(7702 blocker — e.g. permit())</span></span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-green-400">✓</span>

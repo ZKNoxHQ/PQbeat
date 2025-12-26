@@ -14,7 +14,7 @@ export const wallets: WalletData[] = [
     },
     notes: 'First PQ smart account wallet',
     links: {
-      website: 'https://zknox.io',
+      website: 'https://zknox.com',
     },
   },
   {
@@ -30,7 +30,7 @@ export const wallets: WalletData[] = [
     },
     notes: 'First hardware wallet with ML-DSA support',
     links: {
-      website: 'https://zknox.io',
+      website: 'https://zknox.com',
     },
   },
   {

@@ -202,7 +202,8 @@ export default function MethodologyPage() {
           <div className="bg-pq-surface rounded-xl border border-pq-border p-6">
             <h3 className="font-medium mb-4 text-pq-accent">Protocols</h3>
             <ul className="space-y-2 text-sm text-pq-text-dim">
-              <li><strong className="text-pq-text">No EOA Gates:</strong> No tx.origin == msg.sender or isContract() restrictions</li>
+              <li><strong className="text-pq-text">No 4337 Gates:</strong> No tx.origin == msg.sender restrictions (blocks bundler-based 4337)</li>
+              <li><strong className="text-pq-text">No 7702 Gates:</strong> No extcodesize() == 0 checks (e.g. permit() on some ERC-20s fails for 7702 accounts)</li>
               <li><strong className="text-pq-text">ERC-1271 Support:</strong> Accepts smart contract signatures where required</li>
               <li><strong className="text-pq-text">Smart Wallet Tested:</strong> Confirmed working with 4337/7702 wallets</li>
               <li><strong className="text-pq-text">Governance PQ:</strong> Admin/governance keys are PQ-secured</li>

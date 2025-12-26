@@ -80,7 +80,7 @@ const pqProjects = [
     status: 'active',
     features: ['ML-DSA (Dilithium)', 'Falcon', 'ERC-4337', 'BIP39 PQ Derivation'],
     links: {
-      website: 'https://zknox.io',
+      website: 'https://zknox.com',
       github: 'https://github.com/ZKNoxHQ',
     },
   },

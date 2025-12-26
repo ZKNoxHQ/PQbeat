@@ -17,7 +17,7 @@ export function Footer() {
           
           <div className="flex items-center gap-6 text-sm text-pq-text-dim">
             <a
-              href="https://zknox.io"
+              href="https://zknox.com"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-pq-accent transition-colors"
