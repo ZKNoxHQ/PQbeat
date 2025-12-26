@@ -222,4 +222,42 @@ export const protocols: ProtocolData[] = [
       docs: 'https://docs.uniswap.org/contracts/uniswapx/overview',
     },
   },
+  {
+    id: 'morpho-blue',
+    name: 'Morpho Blue',
+    chain: 'ethereum',
+    stage: 2,
+    details: {
+      supports_4337: true,
+      supports_7702: true,
+      erc_1271: true,
+      governance_pq: null,
+      immutable: true,
+    },
+    notes: 'Immutable core - owner can only enable IRMs/LLTVs, no fund access',
+    links: {
+      website: 'https://morpho.org',
+      docs: 'https://docs.morpho.org',
+    },
+  },
+  {
+    id: 'morpho-vaults',
+    name: 'Morpho Vaults',
+    chain: 'ethereum',
+    stage: 1,
+    details: {
+      supports_4337: true,
+      supports_7702: true,
+      erc_1271: true,
+      governance_pq: false,
+      immutable: true,
+    },
+    tvl_governance: '~$3B+',
+    risk_level: 'high',
+    notes: 'Immutable vaults, but Curator/Allocator roles can manipulate allocations (timelocked)',
+    links: {
+      website: 'https://morpho.org',
+      docs: 'https://docs.morpho.org',
+    },
+  },
 ];

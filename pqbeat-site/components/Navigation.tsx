@@ -10,6 +10,7 @@ const navItems = [
   { href: '/chains', label: 'L1/L2 Chains' },
   { href: '/wallets', label: 'Wallets' },
   { href: '/protocols', label: 'Protocols' },
+  { href: '/tls', label: 'TLS' },
   { href: '/roadmap', label: 'Roadmap' },
   { href: '/methodology', label: 'Methodology' },
 ];
