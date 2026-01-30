@@ -25,7 +25,7 @@ export const wallets: WalletData[] = [
     chains: ['ethereum'],
     details: {
       pq_smart_account: true,
-      pq_algorithms: ['ML-DSA (Dilithium)', 'Falcon'],
+      pq_algorithms: ['ML-DSA (Dilithium)'],
       bip39_pq_derivation: true,
     },
     notes: 'First hardware wallet with ML-DSA support',
