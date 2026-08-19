@@ -34,6 +34,25 @@ export const wallets: WalletData[] = [
     },
   },
   {
+    id: 'pq1',
+    name: 'PQ1',
+    type: 'hardware',
+    stage: 1,
+    chains: ['EVM'],
+    details: {
+      pq_smart_account: true,
+      pq_algorithms: ['SPHINCS+ (C10)'],
+      bip39_pq_derivation: true,
+    },
+    notes:
+      'Air-gapped hardware signer; ERC-4337 v0.6 smart account signing only with ' +
+      'SPHINCS+C10, no ECDSA fallback. Open-source firmware and contracts, ' +
+      'reproducible builds (github.com/EthereumPhone/PQ1). Ships Q4 2026.',
+    links: {
+      website: 'https://freedomfactory.io',
+    },
+  },
+  {
     id: 'ledger',
     name: 'Ledger',
     type: 'hardware',
