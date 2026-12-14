@@ -34,6 +34,26 @@ export const wallets: WalletData[] = [
     },
   },
   {
+    id: 'glaux',
+    name: 'Glaux',
+    type: 'software',
+    stage: 1,
+    chains: ['ethereum', 'arbitrum', 'base'],
+    details: {
+      pq_smart_account: true,
+      pq_algorithms: ['SLH-DSA-SHA2-128s (FIPS 205)', 'Falcon-512 (opt-in)', 'P2SPX-C-GL8-128s STARK (experimental)'],
+      bip39_pq_derivation: false,
+    },
+    notes:
+      'Open-source ERC-4337/ERC-7579 smart account with dormant SLH-DSA-SHA2-128s reserve ' +
+      '(2,058 B pure-Solidity verifier, MIT), optional Falcon-512 session module, and transparent ' +
+      'Rust/Solidity STARK batch prover (pq-stark-prover). Testnet deployments live on Sepolia, ' +
+      'Arbitrum Sepolia, and Base Sepolia; unaudited.',
+    links: {
+      website: 'https://github.com/glaux-eth/glaux',
+    },
+  },
+  {
     id: 'ledger',
     name: 'Ledger',
     type: 'hardware',
