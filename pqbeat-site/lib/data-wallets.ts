@@ -34,6 +34,26 @@ export const wallets: WalletData[] = [
     },
   },
   {
+    id: 'wintr',
+    name: 'Wintr',
+    type: 'software',
+    stage: 1,
+    chains: ['base', 'ethereum', 'arbitrum'],
+    details: {
+      pq_smart_account: true,
+      pq_algorithms: ['WOTS+ over keccak256 (ERC-8553)'],
+      bip39_pq_derivation: false,
+    },
+    notes:
+      'Two-key vault: every move needs an ECDSA wallet key plus a one-time WOTS+ key from a 24-word phrase; ' +
+      'big moves wait out a delay either key can cancel. ~110k gas per WOTS+ check, ~277k per vault action. ' +
+      'Deployed and source-verified on Base plus Ethereum, Base, Arbitrum and Ink testnets; contracts independently ' +
+      'reviewed (scoped), not yet production-approved.',
+    links: {
+      website: 'https://www.wintrvault.com',
+    },
+  },
+  {
     id: 'ledger',
     name: 'Ledger',
     type: 'hardware',
